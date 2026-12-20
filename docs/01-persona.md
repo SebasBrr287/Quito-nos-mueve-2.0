@@ -4,7 +4,7 @@
 
 | Campo | Perfil de uso |
 |---|---|
-| Nombre y edad | SEBAS   19|
+| Nombre y edad | DANIELA   19|
 | Ocupación y contexto | Se desplaza con regularidad por la ciudad y consulta el teléfono mientras espera el transporte. El P1 describe el contexto de viaje sin restringirlo a una ocupación. |
 | Objetivo | Quiero entrar a mi cuenta, ubicar mi parada y saber si alcanzo a tomar la siguiente unidad. Es una síntesis del objetivo, no una cita de entrevista. |
 | Frustraciones | Tener que volver a ingresar, guardar capturas del QR y buscar las rutas entre marcadores difíciles de distinguir. |
