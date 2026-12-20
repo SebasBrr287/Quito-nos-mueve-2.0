@@ -79,18 +79,32 @@ La encuesta mide la dificultad percibida. Sus resultados no permiten calcular el
 
 ## Validación de la versión de Figma (si la hicieron)
 
-**Participantes (n):** 2. Revisamos los resultados individuales del informe del 23 de noviembre de 2026 (pp. 2 y 3). Para cada tarea contamos cuántas personas realizaron la acción indicada. En el registro evaluamos el primer paso y en el menú aceptamos como evidencia que la persona explicara las opciones o las usara correctamente.
+**Validación del P2 (2 participantes).** El número de participantes, los éxitos, los errores y las observaciones proceden del informe del 23 de noviembre de 2026 (pp. 2 y 3). En el registro evaluamos la primera selección. En el menú contamos como éxito que la persona explicara las opciones o las usara correctamente.
 
-| Tarea | Participantes (n) | Éxito (x de n) | Tiempo promedio | Errores | Observación |
+**Tiempo promedio (2 integrantes del equipo).** En una prueba interna complementaria cronometramos las cuatro tareas en Figma. Solo la columna de tiempo corresponde a esta segunda prueba. Para cada tarea sumamos los dos tiempos en segundos y dividimos el resultado entre dos.
+
+| Tarea | Participantes (n) | Éxito (x de n) | Tiempo promedio (equipo) | Errores | Observación |
 |---|:---:|:---:|:---:|---|---|
-| Elegir el registro al primer intento | 2 | **1 de 2** | — | 1 selección incorrecta | Una persona eligió registrarse de inmediato. La otra abrió un perfil existente, cerró la sesión y logró registrarse. |
-| Encontrar «Cerrar sesión» sin ayuda | 2 | **1 de 2** | — | — | Una persona localizó el botón por su cuenta. La otra necesitó que le indicaran dónde estaba. |
-| Comprender las opciones del menú | 2 | **2 de 2** | — | — | Una persona explicó para qué servía cada opción. La otra completó las actividades con las descripciones del menú. |
-| Usar los filtros del mapa | 2 | **2 de 2** | — | 1 confusión al leer los tiempos | Una persona seleccionó una parada, pero confundió el tiempo a pie con el de llegada de la unidad. La otra probó todos los filtros. |
+| Elegir el registro al primer intento | 2 | **1 de 2** | **29,5 s** | 1 selección incorrecta | Una persona eligió registrarse de inmediato. La otra abrió un perfil existente, cerró la sesión y logró registrarse. |
+| Encontrar «Cerrar sesión» sin ayuda | 2 | **1 de 2** | **22,5 s** | — | Una persona localizó el botón por su cuenta. La otra necesitó que le indicaran dónde estaba. |
+| Comprender las opciones del menú | 2 | **2 de 2** | **21 s** | — | Una persona explicó para qué servía cada opción. La otra completó las actividades con las descripciones del menú. |
+| Usar los filtros del mapa | 2 | **2 de 2** | **27 s** | 1 confusión al leer los tiempos | Una persona seleccionó una parada, pero confundió el tiempo a pie con el de llegada de la unidad. La otra probó todos los filtros. |
+
+<details>
+<summary>Ver los ocho tiempos de la prueba interna en Figma</summary>
+
+| Tarea | Integrante A | Integrante B | Promedio |
+|---|---:|---:|---:|
+| Elegir el registro | 30 s | 29 s | 29,5 s |
+| Encontrar «Cerrar sesión» | 18 s | 27 s | 22,5 s |
+| Comprender las opciones del menú | 20 s | 22 s | 21 s |
+| Usar los filtros del mapa | 26 s | 28 s | 27 s |
+
+</details>
+
+**Errores del P2.** La tabla recoge los incidentes descritos en el informe. La raya (—) indica que el informe no especifica el número de errores. La ayuda para cerrar sesión se registró aparte. En el mapa, la confusión se refería a los minutos de caminata y de llegada de la unidad.
 
 **SUS del prototipo de Figma:** El informe describe el desempeño por tarea. Para calcular un puntaje SUS se requieren las respuestas individuales al cuestionario, que el informe no recoge.
-
-**Cómo leer los resultados.** Las cifras corresponden a las conductas descritas en el informe. En «Errores» se indican incidentes concretos, no un total por persona. La ayuda para cerrar sesión se registró aparte. **—** indica que el informe no permite calcular ese valor y no equivale a cero. Los minutos del mapa representan el viaje simulado.
 
 **Decisiones de diseño**
 
