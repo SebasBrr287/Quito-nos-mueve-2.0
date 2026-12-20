@@ -9,7 +9,7 @@
 | Objetivo | Quiero entrar a mi cuenta, ubicar mi parada y saber si alcanzo a tomar la siguiente unidad. Es una síntesis del objetivo, no una cita de entrevista. |
 | Frustraciones | Tener que volver a ingresar, guardar capturas del QR y buscar las rutas entre marcadores difíciles de distinguir. |
 | Dispositivo y habilidades | Usa un celular para consultar rutas, gestionar sus viajes y revisar el saldo. No se presupone que conozca todos los recorridos. |
-| Evidencia | Perfil del P1, *Quito Nos Mueve 2.0 (Interfaz de Usuario)*, p. 3. En el P2, 17 de 27 usaban aplicaciones de transporte a diario o varias veces por semana. Tres entrevistas respaldan la necesidad de explicar las opciones. La prueba del prototipo incluyó a dos personas. [Detalle y fuentes](02-investigacion.md). |
+| Evidencia | Perfil del P1, *Quito Nos Mueve 2.0 (Interfaz de Usuario)*, p. 3. En el P2, 17 de 27 usaban aplicaciones de transporte a diario o varias veces por semana. Tres entrevistas respaldan la necesidad de explicar las opciones. La prueba del prototipo incluyó a dos personas.|
 
 ## Escenario de uso
 
