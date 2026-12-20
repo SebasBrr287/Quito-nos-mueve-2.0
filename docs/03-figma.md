@@ -2,7 +2,7 @@
 
 [Abrir el prototipo interactivo de Quito Nos Mueve 2.0](https://www.figma.com/proto/A75ZS6fqru9XpeepNA9Ke6/Quito-Nos-Mueve-2.0?node-id=192-3&scaling=scale-down&content-scaling=fixed&page-id=0%3A1&starting-point-node-id=192%3A3)
 
-El enlace del informe del P2 abre «Planificar Viaje Interactivo». El contenido identifica la aplicación como Quito Nos Mueve 2.0. Las referencias PNG se capturaron en la vista de presentación del 20 de diciembre de 2026, sin la barra de Figma. Los recortes muestran el contenido del teléfono.
+El enlace del informe del P2 abre "Planificar Viaje Interactivo". El contenido identifica la aplicación como Quito Nos Mueve 2.0. Las referencias PNG se capturaron en la vista de presentación del 20 de diciembre de 2026, sin la barra de Figma. Los recortes muestran el contenido del teléfono.
 
 ## Recorrido
 
