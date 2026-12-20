@@ -2,15 +2,17 @@
 
 ## Línea base (semana 7)
 
+Evaluamos la aplicación original mediante una [inspección heurística](01-persona.md). Identificamos **5 problemas de usabilidad**. De ellos, 4 se clasificaron como mayores (gravedad 3 de 4) y 1 como moderado (2 de 4).
+
 | Tarea | Participantes (n) | Éxito (x de n) | Tiempo promedio | Errores | Observación |
-|---|---|---|---|---|---|
-| T1: Ingresar con una cuenta registrada | Sin registro | No se midió | No se midió | No se midió | La app vuelve a pedir el inicio de sesión. |
-| T2: Buscar una parada y consultar una ruta | Sin registro | No se midió | No se midió | No se midió | Cuesta distinguir las paradas y sus rutas en el mapa. |
-| T3: Acceder al código QR | Sin registro | No se midió | No se midió | No se midió | La cuenta regresiva genera dudas sobre la vigencia del QR. |
+|---|:---:|:---:|:---:|:---:|---|
+| T1: Ingresar con una cuenta registrada | — | — | — | — | **F1.** La app vuelve a pedir el inicio de sesión al intentar abrir el QR. |
+| T2: Buscar una parada y consultar una ruta | — | — | — | — | **F3 y F4.** Cuesta distinguir las paradas en el mapa. Al elegir una, las rutas y los tiempos de llegada son poco visibles. |
+| T3: Acceder al código QR | — | — | — | — | **F2.** La cuenta regresiva de 15 segundos genera dudas sobre la vigencia del código. |
 
-**SUS de la interfaz original:** No se midió. El informe no incluye un puntaje de 0 a 100 ni el número de participantes (n).
+**SUS de la interfaz original:** No aplica a esta inspección heurística. La gravedad de los hallazgos y el puntaje SUS son indicadores distintos.
 
-Las observaciones provienen de la [inspección heurística del Progreso 1](01-persona.md). Para la semana 7 solo contamos con observaciones de la interfaz original. Las 27 respuestas de la encuesta y las pruebas de Figma con 2 personas se presentan por separado.
+**—** señala las métricas de una prueba con participantes. La inspección evaluó la interfaz y detectó además un problema transversal (**F5**). En el inicio, las opciones secundarias compiten con las funciones de transporte.
 
 ## Encuesta
 
@@ -66,22 +68,24 @@ La encuesta mide la dificultad percibida. Sus resultados no permiten calcular el
 
 ## Validación de la versión de Figma (si la hicieron)
 
-Participaron **2 personas**. El informe del 23 de noviembre de 2026 describe las tareas y las dificultades observadas. La columna de éxito recoge solo las acciones que se pudieron comprobar.
+**Participantes (n):** 2. Revisamos los resultados individuales del informe del 23 de noviembre de 2026 (pp. 2 y 3). Para cada tarea contamos cuántas personas realizaron la acción indicada. En el registro evaluamos el primer paso y en el menú aceptamos como evidencia que la persona explicara las opciones o las usara correctamente.
 
 | Tarea | Participantes (n) | Éxito (x de n) | Tiempo promedio | Errores | Observación |
-|---|---|---|---|---|---|
-| Crear un perfil | 2 | Sin recuento final | Sin registro | Sin recuento | 1 de 2 eligió el registro de inmediato. La otra persona abrió un perfil existente, salió y se registró. |
-| Encontrar «Cerrar sesión» sin ayuda | 2 | 1 de 2 | Sin registro | Sin recuento | 1 de 2 necesitó ayuda para localizar el botón. |
-| Identificar las opciones del menú | 2 | Sin recuento final | Sin registro | Sin recuento | 2 de 2 mostraron comprensión. Una persona explicó las opciones y la otra se guio por las descripciones. |
-| Usar los filtros del mapa | 2 | 2 de 2 | Sin registro | Sin recuento | Una persona seleccionó una parada y la otra probó todos los filtros. 1 de 2 confundió el tiempo a pie con el de llegada. |
+|---|:---:|:---:|:---:|---|---|
+| Elegir el registro al primer intento | 2 | **1 de 2** | — | 1 selección incorrecta | Una persona eligió registrarse de inmediato. La otra abrió un perfil existente, cerró la sesión y logró registrarse. |
+| Encontrar «Cerrar sesión» sin ayuda | 2 | **1 de 2** | — | — | Una persona localizó el botón por su cuenta. La otra necesitó que le indicaran dónde estaba. |
+| Comprender las opciones del menú | 2 | **2 de 2** | — | — | Una persona explicó para qué servía cada opción. La otra completó las actividades con las descripciones del menú. |
+| Usar los filtros del mapa | 2 | **2 de 2** | — | 1 confusión al leer los tiempos | Una persona seleccionó una parada, pero confundió el tiempo a pie con el de llegada de la unidad. La otra probó todos los filtros. |
 
-**SUS del prototipo de Figma:** El informe no incluye un puntaje SUS. Tampoco recoge tiempos cronometrados ni un conteo sistemático de errores. Los minutos del mapa corresponden al viaje simulado.
+**SUS del prototipo de Figma:** El informe describe el desempeño por tarea. Para calcular un puntaje SUS se requieren las respuestas individuales al cuestionario, que el informe no recoge.
+
+**Cómo leer los resultados.** Las cifras corresponden a las conductas descritas en el informe. En «Errores» se indican incidentes concretos, no un total por persona. La ayuda para cerrar sesión se registró aparte. **—** indica que el informe no permite calcular ese valor y no equivale a cero. Los minutos del mapa representan el viaje simulado.
 
 **Decisiones de diseño**
 
-- Separar «Registrar nuevo usuario» de la selección de un perfil guardado y mantener «Cerrar sesión» visible.
-- Conservar el nombre y una descripción breve en cada opción del menú.
-- Mostrar por separado el tiempo a pie y el tiempo de llegada de la unidad.
+- **Registro y salida.** Distinguir «Registrar nuevo usuario» de los perfiles guardados y mantener visible «Cerrar sesión».
+- **Menú.** Conservar las descripciones breves que ayudaron a reconocer las funciones.
+- **Mapa.** Mostrar por separado el tiempo a pie y el tiempo de llegada de la unidad.
 
 ---
 
