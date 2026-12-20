@@ -17,7 +17,7 @@ Antes de llegar a La Y, la pasajera abre la aplicación. Como ya creó un perfil
 
 ## Hallazgos de la evaluación heurística
 
-El informe del P1 calificó cuatro problemas como mayores y uno como moderado. Para la escala de la plantilla usamos 3 para «mayor» y 2 para «moderado». Son valoraciones de la revisión heurística, no conteos de participantes.
+El informe del P1 calificó cuatro problemas como mayores y uno como moderado. Para la escala de la plantilla usamos 3 para "mayor" y 2 para "moderado". Son valoraciones de la revisión heurística, no conteos de participantes.
 
 | ID | Heurística de Nielsen | Pantalla y problema observado | Gravedad (0 a 4) | Decisión de diseño |
 |---|---|---|---|---|
