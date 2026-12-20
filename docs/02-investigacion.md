@@ -29,7 +29,7 @@ Las cuatro acciones que aparecen en el menú reúnen **25 de 27** preferencias. 
 
 ### Dificultad percibida por tarea
 
-Agrupamos 1 y 2 como «fácil o muy fácil», 3 como «intermedia» y 4 y 5 como «difícil o muy difícil», según la leyenda de la página 4.
+Agrupamos 1 y 2 como "fácil o muy fácil", 3 como "intermedia" y 4 y 5 como "difícil o muy difícil", según la leyenda de la página 4.
 
 | Tarea | Fácil o muy fácil | Intermedia | Difícil o muy difícil |
 |---|---|---|---|
