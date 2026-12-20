@@ -1,16 +1,15 @@
-<!DOCTYPE html>
-<!-- data-vista="todas": la app se adapta al celular y al computador.
-     data-vista="celular": su Figma es solo de teléfono; en el computador se ve dentro de un marco de celular
-     (lo decide docs/DESIGN.md, sección Layout). -->
-<html lang="es" data-vista="todas">
+<!doctype html>
+<html lang="es" data-vista="celular">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Proyecto HCI</title>
-  <!-- Para instalarla en el celular (Agregar a pantalla de inicio): nombre e ícono en manifest.json e img/. -->
+  <meta name="theme-color" content="#1659CE">
+  <title>Quito Nos Mueve 2.0 · Interactiva</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&amp;display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/estilos.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231659CE'/%3E%3Cpath d='M8 24V10Q8 7 12 7H20Q24 7 24 10V24H8ZM8 16H24M11 20H13M19 20H21M11 24V27M21 24V27' stroke='white' stroke-width='2' fill='none'/%3E%3C/svg%3E">
   <script>
-    // El manifiesto solo sirve publicado (https). Abierto con doble clic (file://) el navegador lo bloquea
-    // y marca un error en la consola, así que en ese caso no se agrega.
     if (location.protocol !== 'file:') {
       const manifiesto = document.createElement('link');
       manifiesto.rel = 'manifest';
@@ -18,55 +17,264 @@
       document.head.appendChild(manifiesto);
     }
   </script>
-  <link rel="icon" href="img/icono-192.png">
-  <link rel="apple-touch-icon" href="img/icono-192.png">
-  <meta name="theme-color" content="#8f0000">
-  <meta name="apple-mobile-web-app-capable" content="yes">
-  <meta name="mobile-web-app-capable" content="yes">
-  <link rel="stylesheet" href="css/tokens.css">
-  <link rel="stylesheet" href="css/estilos.css">
 </head>
 <body>
-  <header class="barra">
-    <h1>Proyecto HCI</h1>
-  </header>
-
+  <svg xmlns="http://www.w3.org/2000/svg" class="simbolos" aria-hidden="true" focusable="false">
+    <symbol id="bus" viewBox="0 0 24 24">
+      <rect x="4" y="3" width="16" height="16" rx="3"/><path d="M4 11h16M10 6h4M6 19v2m12-2v2M2 8h2m16 0h2M8 15h.2m7.6 0h.2"/>
+    </symbol>
+    <symbol id="flecha" viewBox="0 0 24 24"><path d="m11 5-7 7 7 7M4 12h16"/></symbol>
+    <symbol id="entrar" viewBox="0 0 24 24"><path d="m9 6 6 6-6 6"/></symbol>
+    <symbol id="salir" viewBox="0 0 24 24"><path d="M10 4H5a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h5M9 12h12m-5-5 5 5-5 5"/></symbol>
+    <symbol id="mapa" viewBox="0 0 24 24"><path d="m2 5 6-3 8 3 6-3v17l-6 3-8-3-6 3ZM8 2v17m8-14v17"/></symbol>
+    <symbol id="ruta" viewBox="0 0 24 24"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="19" r="3"/><path d="M15 5H6.5a3.5 3.5 0 0 0 0 7h11a3.5 3.5 0 0 1 0 7H9"/></symbol>
+    <symbol id="cartera" viewBox="0 0 24 24"><path d="M19 7V5a2 2 0 0 0-2-2H5a2 2 0 0 0 0 4h14a2 2 0 0 1 2 2v2M3 5v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-3"/><path d="M22 11h-5a2.5 2.5 0 0 0 0 5h5Z"/></symbol>
+    <symbol id="codigo" viewBox="0 0 24 24"><rect x="3" y="3" width="6" height="6" rx="1"/><rect x="15" y="3" width="6" height="6" rx="1"/><rect x="3" y="15" width="6" height="6" rx="1"/><path d="M12 3v2m0 4v3h3m4 0h2M3 12h2m4 0h.2M12 16v2m0 3h.2M16 21v-5h3m2 0v2m0 3h.1"/></symbol>
+    <symbol id="mira" viewBox="0 0 24 24"><circle cx="12" cy="12" r="7"/><circle cx="12" cy="12" r="2"/><path d="M12 1v4m0 14v4M1 12h4m14 0h4"/></symbol>
+    <symbol id="cambio" viewBox="0 0 24 24"><path d="M7 20V4L3 8m4-4 4 4M17 4v16l-4-4m4 4 4-4"/></symbol>
+    <symbol id="renovacion" viewBox="0 0 24 24"><path d="M20 10a8 8 0 1 0-1 7M20 4v6h-6"/></symbol>
+  </svg>
   <main>
-    <!-- Una <section data-pantalla="..."> por pantalla del Figma (docs/03-figma.md).
-         El agente reemplaza estas dos pantallas de muestra con las del proyecto. -->
-    <section data-pantalla="inicio">
-      <h2>La plantilla funciona</h2>
-      <div class="tarjeta">
-        <p>Si ven esta página publicada, GitHub Pages está listo.</p>
-        <p>Siguiente paso: llenen los archivos de la carpeta <code>docs/</code> y pidan al agente la primera historia con <code>prompts/01-arrancar.md</code>.</p>
+    <p id="fallo-memoria" role="status" hidden>El navegador solo conserva los cambios hasta que recargues la página.</p>
+    <!-- H2. El primer perfil sirve para recorrer la demostración sin datos reales. -->
+    <section data-pantalla="inicio" class="activa" aria-labelledby="titulo-inicio">
+      <header class="cabecera portada">
+        <div class="fila">
+          <span class="sello"><svg aria-hidden="true"><use href="#bus"/></svg></span>
+          <button id="texto-grande" type="button" aria-pressed="false">Texto grande</button>
+        </div>
+        <p class="marca">Quito Nos Mueve <span>2.0</span></p>
+        <h1 id="titulo-inicio">Inicio de sesión</h1>
+        <p>Selecciona tu perfil para continuar tu viaje por Quito.</p>
+      </header>
+      <div class="contenido viajeros">
+        <h2>¿Quién está viajando?</h2>
+        <div id="perfiles">
+          <a class="perfil" href="#/menu" aria-label="Iniciar sesión como Usuario 1">
+            <span class="iniciales" aria-hidden="true">U1</span>
+            <span class="identidad"><strong>Usuario 1</strong><span>Perfil de viajero</span></span>
+            <svg aria-hidden="true"><use href="#entrar"/></svg>
+          </a>
+        </div>
+        <a class="boton secundario" href="#/registro">Registrar nuevo usuario</a>
+        <p id="aviso-datos" class="mensaje" role="status"></p>
       </div>
-      <div class="acciones">
-        <a class="boton principal" href="#/prueba">Probar la navegación</a>
+      <footer>Demo interactiva · Datos simulados</footer>
+    </section>
+
+    <!-- H1. Los datos nunca se envían por URL ni a un servidor. -->
+    <section data-pantalla="registro" aria-labelledby="titulo-registro">
+      <header class="barra">
+        <a class="atras" href="#/inicio" aria-label="Volver al inicio de sesión"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        <h1 id="titulo-registro">Registro de usuario</h1>
+      </header>
+      <div class="contenido registro">
+        <h2>Crea tu perfil</h2>
+        <p>Ingresa tus datos para comenzar a moverte por Quito.</p>
+        <form id="registro" autocomplete="off" action="#/registro" novalidate>
+          <div class="campo">
+            <label for="nombres">Nombres</label>
+            <input id="nombres" placeholder="Ej. María Fernanda" maxlength="50" required aria-describedby="error-nombres">
+            <p class="error" id="error-nombres" hidden>Ingresa al menos un nombre.</p>
+          </div>
+          <div class="campo">
+            <label for="apellidos">Apellidos</label>
+            <input id="apellidos" placeholder="Ej. Pérez Andrade" maxlength="50" required aria-describedby="error-apellidos">
+            <p class="error" id="error-apellidos" hidden>Ingresa al menos un apellido.</p>
+          </div>
+          <div class="campo">
+            <label for="cedula">Número de cédula</label>
+            <input id="cedula" inputmode="numeric" type="text" placeholder="10 dígitos" pattern="[0-9]{10}" required aria-describedby="aviso-privacidad error-cedula">
+            <p class="error" id="error-cedula" hidden>La cédula debe tener 10 dígitos.</p>
+            <p id="aviso-privacidad">Usa datos ficticios. La cédula no se guarda.</p>
+          </div>
+          <button type="submit" class="boton principal">Crear perfil</button>
+        </form>
       </div>
     </section>
 
-    <section data-pantalla="prueba">
-      <h2>Segunda pantalla</h2>
-      <p>Esta pantalla se abrió con el enlace <code>#/prueba</code>. Así se conectan las pantallas del flujo.</p>
-      <p>Veces que abrieron esta pantalla en este navegador: <strong id="contador">0</strong> (se guarda con <code>js/datos.js</code>).</p>
-      <div class="acciones">
-        <a class="boton" href="#/inicio">Volver</a>
+    <!-- H3. Cada tarjeta tiene un texto propio y abre su pantalla. -->
+    <section data-pantalla="menu" aria-labelledby="titulo-menu">
+      <header class="cabecera bienvenida">
+        <div class="fila">
+          <div class="logo">
+            <span class="sello"><svg aria-hidden="true"><use href="#bus"/></svg></span>
+            <p class="marca">Quito Nos Mueve <span>2.0</span></p>
+          </div>
+          <a id="cerrar-sesion" href="#/inicio"><svg aria-hidden="true"><use href="#salir"/></svg>Cerrar sesión</a>
+        </div>
+        <p id="saludo">Bienvenido</p>
+        <h1 id="titulo-menu">Quito te espera.</h1>
+      </header>
+      <div class="contenido opciones">
+        <p id="estado-registro" class="mensaje" role="status"></p>
+        <h2>Elige una opción para tu viaje</h2>
+        <div class="cuadricula">
+          <button type="button" data-destino="mapa">
+            <span class="simbolo"><svg aria-hidden="true"><use href="#mapa"/></svg></span>
+            <strong>Mapa</strong><span>Consulta mapa, recorrido y tiempo estimado</span>
+          </button>
+          <button type="button" data-destino="planificar">
+            <span class="simbolo"><svg aria-hidden="true"><use href="#ruta"/></svg></span>
+            <strong>Planificar viaje</strong><span>Consulta rutas desde tu punto de origen</span>
+          </button>
+          <button type="button" data-destino="saldo">
+            <span class="simbolo"><svg aria-hidden="true"><use href="#cartera"/></svg></span>
+            <strong>Consultar saldo</strong><span>Consulta el saldo de tu cuenta</span>
+          </button>
+          <button type="button" data-destino="qr">
+            <span class="simbolo"><svg aria-hidden="true"><use href="#codigo"/></svg></span>
+            <strong>Generar QR</strong><span>Simula un viaje y revisa tu código</span>
+          </button>
+        </div>
+      </div>
+    </section>
+<section data-pantalla="mapa" aria-labelledby="titulo-mapa">
+      <header class="barra interior">
+        <a class="atras" href="#/menu" aria-label="Volver al menú"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        <h1 id="titulo-mapa">Explora Quito</h1>
+      </header>
+      <div id="filtros" role="group" aria-label="Filtrar por transporte">
+        <button type="button" data-filtro="todos" aria-pressed="true">Todos</button>
+        <button type="button" data-filtro="M" data-linea="M" aria-pressed="false">Metro</button>
+        <button type="button" data-filtro="T" data-linea="T" aria-pressed="false">Trolebús</button>
+        <button type="button" data-filtro="E" data-linea="E" aria-pressed="false">Ecovía</button>
+        <button type="button" data-filtro="B" data-linea="B" aria-pressed="false">Bus</button>
+      </div>
+      <div id="visor" role="group" aria-label="Mapa esquemático de Quito. Selecciona una parada o utiliza la lista.">
+        <div id="plano">
+          <svg class="geografia" viewBox="0 0 360 360" preserveAspectRatio="none" aria-hidden="true">
+            <defs>
+              <pattern id="manzanas" width="62" height="48" patternUnits="userSpaceOnUse" patternTransform="rotate(-8)">
+                <path d="M0 0H62M0 24H62M0 0V48M33 0V24M20 24V48" class="calle"/>
+              </pattern>
+            </defs>
+            <rect width="360" height="360" fill="var(--plano-fondo)"/>
+            <path d="M0 0H45L29 61 50 116 12 243 44 297 31 360H0ZM255 0H360V124L305 85 265 83 245 22Z" fill="var(--plano-verde)"/>
+            <path d="M318 0Q356 84 323 156T283 284L343 360" class="rio"/>
+            <rect width="360" height="360" fill="url(#manzanas)"/>
+            <path class="avenida" d="M65 0L106 122 65 236 83 360M151 0L138 158 188 274 153 360M302 0L283 112 245 186 217 360M9 94L350 51M20 245L348 189M0 262L360 327M0 313L347 249"/>
+            <path fill="var(--plano-parque)" d="M104 115L150 109 159 160 112 165ZM90 219L136 213 139 232 93 236ZM181 16L226 8 231 35 186 44Z"/>
+            <g id="lineas-plano"></g>
+          </svg>
+          <div id="marcas"></div>
+        </div>
+        <div class="controles-plano">
+          <button type="button" id="centrar" aria-label="Centrar mapa"><svg aria-hidden="true"><use href="#mira"/></svg></button>
+          <button type="button" id="mas" aria-label="Acercar mapa">+</button>
+          <button type="button" id="menos" aria-label="Alejar mapa">−</button>
+        </div>
+      </div>
+      <div class="zona mapa-datos">
+        <p class="suave" id="guia-mapa" role="status">Toca una parada para ver su información.</p>
+        <div id="parada-elegida" hidden></div>
+        <div class="fila titulo-lista"><h2 id="titulo-lista-mapa">Paradas cercanas</h2><span class="suave">A pie</span></div>
+        <div id="estaciones"></div>
+        <p class="suave nota">Mapa esquemático. Las distancias y los tiempos son de ejemplo.</p>
+        <a class="regresar" href="#/menu">Volver al menú</a>
+      </div>
+    </section>
+
+    <section data-pantalla="planificar" aria-labelledby="titulo-planificar">
+      <header class="barra interior">
+        <a class="atras" href="#/menu" aria-label="Volver al menú"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        <h1 id="titulo-planificar">Planificar viaje</h1>
+      </header>
+      <div class="zona">
+        <h2>¿A dónde vamos?</h2>
+        <p class="suave bajada">Escribe una parada o elígela de la lista.</p>
+        <form id="viaje" class="panel" novalidate autocomplete="off">
+          <div class="busqueda">
+            <label for="origen">Origen</label>
+            <input type="text" id="origen" placeholder="Escribe tu punto de partida" required aria-describedby="error-origen" role="combobox" aria-controls="lista-origen" aria-autocomplete="list" aria-expanded="false">
+            <p class="error" id="error-origen" hidden></p>
+            <div class="sugerencias" role="listbox" aria-label="Paradas de origen" id="lista-origen" hidden></div>
+          </div>
+          <button type="button" id="invertir"><svg aria-hidden="true"><use href="#cambio"/></svg>Intercambiar</button>
+          <div class="busqueda">
+            <label for="destino">Destino</label>
+            <input type="text" id="destino" placeholder="Escribe a dónde quieres ir" required aria-describedby="error-destino" role="combobox" aria-controls="lista-destino" aria-autocomplete="list" aria-expanded="false">
+            <p class="error" id="error-destino" hidden></p>
+            <div class="sugerencias" role="listbox" aria-label="Paradas de destino" id="lista-destino" hidden></div>
+          </div>
+          <button type="submit" class="boton principal">Consultar rutas</button>
+        </form>
+        <div id="resultados" hidden>
+          <h2 tabindex="-1" id="titulo-resultados">Rutas sugeridas</h2>
+          <p class="suave bajada">Tiempos simulados con espera y transbordos.</p>
+          <div id="alternativas"></div>
+        </div>
+        <div id="atajos">
+          <h2>Prueba un recorrido</h2>
+          <button class="atajo" data-viaje="y,ejido" type="button"><svg aria-hidden="true"><use href="#ruta"/></svg>La Y → El Ejido<svg aria-hidden="true"><use href="#entrar"/></svg></button>
+          <button class="atajo" data-viaje="carolina,marin" type="button"><svg aria-hidden="true"><use href="#ruta"/></svg>La Carolina → La Marín<svg aria-hidden="true"><use href="#entrar"/></svg></button>
+        </div>
+        <a class="regresar" href="#/menu">Volver al menú</a>
+      </div>
+    </section>
+
+    <section data-pantalla="saldo" aria-labelledby="titulo-saldo">
+      <header class="barra interior">
+        <a class="atras" href="#/menu" aria-label="Volver al menú"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        <h1 id="titulo-saldo">Consultar saldo</h1>
+      </header>
+      <div class="zona">
+        <h2>Tu saldo de transporte</h2>
+        <div class="tarjeta-saldo">
+          <div class="fila"><span id="cuenta"></span><svg aria-hidden="true"><use href="#cartera"/></svg></div>
+          <strong id="valor-saldo"></strong>
+          <span>Saldo de demostración</span>
+        </div>
+        <div class="panel recargar">
+          <h2>Simular una recarga</h2>
+          <div class="montos" role="group" aria-label="Elegir monto en dólares">
+            <button type="button" data-monto="100" aria-pressed="false">$1</button>
+            <button type="button" data-monto="200" aria-pressed="true">$2</button>
+            <button type="button" data-monto="500" aria-pressed="false">$5</button>
+          </div>
+          <button type="button" class="boton principal" id="recargar">Recargar $2,00</button>
+          <p class="mensaje" id="resultado-recarga" role="status"></p>
+          <p class="suave">Solo para practicar. No se cobra dinero real.</p>
+        </div>
+        <a class="boton secundario" href="#/qr"><svg aria-hidden="true"><use href="#codigo"/></svg>Generar QR</a>
+        <div class="fila titulo-lista"><h2>Movimientos</h2></div>
+        <div class="historial" id="historial"></div>
+        <button type="button" class="regresar" id="ver-todos" hidden>Ver todos los movimientos</button>
+        <a class="regresar" href="#/menu">Volver al menú</a>
+      </div>
+    </section>
+
+    <section data-pantalla="qr" aria-labelledby="titulo-qr">
+      <header class="barra interior">
+        <a class="atras" href="#/menu" aria-label="Volver al menú"><svg aria-hidden="true"><use href="#flecha"/></svg></a>
+        <h1 id="titulo-qr">Generar QR</h1>
+      </header>
+      <div class="zona qr-zona">
+        <h2>Tu código de viaje</h2>
+        <p id="titular" class="suave bajada"></p>
+        <div class="panel billete">
+          <strong class="estado" id="estado-qr">QR disponible</strong>
+          <svg id="qr-generado" role="img" aria-label="Código QR de demostración" viewBox="0 0 33 33" shape-rendering="crispEdges">
+            <path id="matriz-qr"/>
+          </svg>
+          <strong class="prueba">QR de demostración · No válido para viajar</strong>
+          <p id="actualizado" class="suave" role="status"></p>
+          <p id="tiempo-qr" class="suave"></p>
+          <button type="button" class="regresar" id="renovar"><svg aria-hidden="true"><use href="#renovacion"/></svg>Actualizar QR</button>
+        </div>
+        <div class="fila total"><span>Saldo simulado</span><strong id="saldo-qr"></strong></div>
+        <button type="button" class="boton principal" id="usar-boleto">Simular viaje por $0,35</button>
+        <p id="resultado-viaje" class="mensaje" role="status"></p>
+        <a class="regresar" id="ir-saldo" href="#/saldo">Ver saldo y movimientos</a>
+        <a class="regresar" href="#/menu">Volver al menú</a>
       </div>
     </section>
   </main>
-
-  <!-- Scripts normales (sin type="module"), para que funcione también con doble clic. -->
+  <noscript>Activa JavaScript en tu navegador para usar la aplicación.</noscript>
   <script src="js/datos.js"></script>
   <script src="js/app.js"></script>
-  <script>
-    // Muestra de cómo guardar un dato: borrar cuando el agente construya la primera historia.
-    window.addEventListener('hashchange', function () {
-      if (location.hash === '#/prueba') {
-        const veces = Datos.leer('visitas', 0) + 1;
-        Datos.guardar('visitas', veces);
-        document.getElementById('contador').textContent = veces;
-      }
-    });
-  </script>
+  <script src="js/red.js"></script>
+  <script src="js/qr.js"></script>
+  <script src="js/interfaz.js"></script>
 </body>
 </html>
