@@ -18,10 +18,10 @@ La aplicación tiene siete pantallas. Desde `#/inicio` se puede pasar a `#/regis
 
 | Elemento | Texto y comportamiento |
 |---|---|
-| Cabecera | «Quito Nos Mueve», «2.0», «Inicio de sesión» y «Selecciona tu perfil para continuar tu viaje por Quito.» |
-| Lista | «¿Quién está viajando?». El ejemplo incluye «U1», «Usuario 1» y «Perfil de viajero». Tocar el perfil abre el menú. Los perfiles creados aparecen en esta misma lista. |
-| Registro | «Registrar nuevo usuario» abre el formulario sin elegir una cuenta existente. |
-| Pie | «Movilidad inteligente para una ciudad que avanza.» |
+| Cabecera | "Quito Nos Mueve", "2.0", "Inicio de sesión" y "Selecciona tu perfil para continuar tu viaje por Quito." |
+| Lista | "¿Quién está viajando?". El ejemplo incluye "U1", "Usuario 1" y "Perfil de viajero". Tocar el perfil abre el menú. Los perfiles creados aparecen en esta misma lista. |
+| Registro | "Registrar nuevo usuario" abre el formulario sin elegir una cuenta existente. |
+| Pie | "Movilidad inteligente para una ciudad que avanza." |
 
 ## 2. Registro de usuario
 
@@ -37,7 +37,7 @@ La flecha regresa al inicio. La pantalla dice «Registro de usuario», «Crea tu
 | APELLIDOS | Ej. Pérez Andrade | Ingresa al menos un apellido. |
 | NÚMERO DE CÉDULA | 10 dígitos | La cédula debe tener 10 dígitos. |
 
-**Crear perfil** lleva al menú al completar el formulario, de acuerdo con H1. Si faltan datos, la página muestra los mensajes junto a los campos y conserva lo que la persona ya escribió. La demostración admite nombres compuestos y comprueba el formato de diez dígitos. Si se ingresan números en los nombres o apellidos, muestra «Escribe tu nombre sin números ni símbolos especiales.» o «Escribe tu apellido sin números ni símbolos especiales.». No comprueba identidades.
+**Crear perfil** lleva al menú al completar el formulario, de acuerdo con H1. Si faltan datos, la página muestra los mensajes junto a los campos y conserva lo que la persona ya escribió. La demostración admite nombres compuestos y comprueba el formato de diez dígitos. Si se ingresan números en los nombres o apellidos, muestra "Escribe tu nombre sin números ni símbolos especiales." o "Escribe tu apellido sin números ni símbolos especiales.". No comprueba identidades.
 
 ## 3. Menú principal
 
