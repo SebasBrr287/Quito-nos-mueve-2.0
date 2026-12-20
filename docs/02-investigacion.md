@@ -43,7 +43,7 @@ La mayor dificultad percibida se concentra en encontrar la parada y la ruta. El 
 
 ## Entrevistas del 22 de noviembre de 2026
 
-El guion contiene seis preguntas sobre primera impresión, navegación, claridad de las opciones, búsqueda, acceso al QR y mejoras. Usamos identificadores anónimos y extractos de los subtítulos del video «Entrevistas». Los minutos corresponden a la grabación incluida en el informe de clase. La grabación se comparte como «No listado» en el material del curso.
+El guion contiene seis preguntas sobre primera impresión, navegación, claridad de las opciones, búsqueda, acceso al QR y mejoras. Usamos identificadores anónimos y extractos de los subtítulos del video "Entrevistas". Los minutos corresponden a la grabación incluida en el informe de clase. La grabación se comparte como «No listado» en el material del curso.
 
 | ID | Contexto y acción comentada | Hallazgo | Fragmento y minuto |
 |---|---|---|---|
