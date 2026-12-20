@@ -4,7 +4,7 @@
 
 El enlace del informe del P2 abre "Planificar Viaje Interactivo". El contenido identifica la aplicación como Quito Nos Mueve 2.0. Las referencias PNG se capturaron en la vista de presentación del 20 de diciembre de 2026, sin la barra de Figma. Los recortes muestran el contenido del teléfono.
 
-## Recorrido
+## Pantallas
 
 - **Primera visita (H1).** Inicio de sesión → Registrar nuevo usuario → Registro de usuario → Crear perfil → Menú principal.
 - **Visita posterior (H2).** Inicio de sesión → Seleccionar perfil → Menú principal.
