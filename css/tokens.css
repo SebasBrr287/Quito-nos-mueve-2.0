@@ -1,45 +1,120 @@
-/* Variables de diseño. Salen de docs/DESIGN.md: si cambian un valor, cámbienlo en los dos.
-   Los componentes usan estas variables; no escriban colores ni tamaños sueltos en estilos.css. */
+/* Quito Nos Mueve 2.0. La escala y los colores provienen de docs/DESIGN.md. */
 :root {
-  /* Colores */
-  --color-primary: #8f0000;
-  --color-on-primary: #ffffff;
-  --color-surface: #ffffff;
-  --color-surface-alt: #f6f1f1;
-  --color-on-surface: #222222;
-  --color-on-surface-muted: #555555;
-  --color-line: #cccccc;
-  --color-success: #2e7d32;
-  --color-error: #c62828;
-  --color-focus: #1565c0;
+  --color-primary: #1659CE;
+  --color-primary-strong: #124CAF;
+  --color-on-primary: #FFFFFF;
+  --color-supporting: #DCE8FF;
+  --color-accent: #D52B3F;
+  --color-surface: #FFFFFF;
+  --color-surface-alt: #F6F8FC;
+  --color-avatar: #EAF1FF;
+  --color-on-surface: #172B4D;
+  --color-on-surface-muted: #5C6C82;
+  --color-line: #DFE6F0;
+  --color-field: #73819A;
+  --color-success: #24624E;
+  --color-error: #B42318;
+  --color-focus: #102C56;
+  --color-frame: #172B4D;
+  --color-backdrop: #E7EEF9;
+  --color-route: #34765F;
+  --color-wallet: #945212;
+  --color-qr: #6343A8;
+  --color-overlay: rgb(23 43 77 / 66%);
+  --color-glass: rgb(255 255 255 / 12%);
+  --sombra-perfil: 0 6px 22px rgb(23 43 77 / 5%);
+  --sombra-marco: 0 20px 60px rgb(23 43 77 / 16%);
 
-  /* Tipografía */
-  --font-family: Arial, Helvetica, sans-serif;
-  --font-size-title: 24px;
-  --font-size-body: 18px;
-  --font-size-label: 16px;
+  --font-family: Inter, Arial, sans-serif;
+  --font-size-body: 1rem;
+  --font-size-label: 1rem;
+  --font-size-option: 1.125rem;
+  --font-size-section: 1.25rem;
+  --font-size-brand: 1.375rem;
+  --font-size-heading: 1.5rem;
+  --font-size-welcome: 1.75rem;
+  --font-size-title: 2rem;
   --font-weight-bold: 700;
-  --line-height-title: 1.25;
+  --font-weight-label: 600;
+  --line-height-title: 1.15;
+  --line-height-welcome: 1.22;
+  --line-height-label: 1.3;
+  --line-height-section: 1.4;
   --line-height-body: 1.5;
+  --tracking-title: -0.035em;
+  --texto-normal: max(100%, 16px);
+  --texto-grande: max(125%, 20px);
 
-  /* Radios */
-  --rounded-sm: 4px;
-  --rounded-md: 8px;
-
-  /* Espaciado */
   --space-xs: 4px;
   --space-sm: 8px;
+  --space-gap: 12px;
   --space-md: 16px;
+  --space-pad: 20px;
   --space-lg: 24px;
   --space-xl: 32px;
+  --space-xxl: 40px;
+  --space-hero: 48px;
+  --space-top: 68px;
+  --top-interior: 60px;
   --touch-target: 44px;
-  --content-width: 640px;
-
-  /* Marco de celular (solo con data-vista="celular", en pantallas anchas) */
-  --color-frame: #222222;
-  --color-backdrop: #e6e6e6;
+  --control: 48px;
+  --icono: 24px;
+  --icono-grande: 32px;
+  --avatar: 56px;
+  --opcion-alto: 200px;
+  --opcion-ancho: 9rem;
+  --rounded-sm: 12px;
+  --rounded-md: 16px;
+  --rounded-profile: 20px;
+  --rounded-card: 22px;
+  --rounded-header: 36px;
+  --rounded-frame: 44px;
+  --borde: 1px;
+  --anillo: 3px;
   --frame-width: 390px;
   --frame-height: 844px;
-  --frame-border: 12px;
-  --rounded-frame: 44px;
+  --frame-border: 10px;
+  --margen: var(--space-lg);
+  --alto-app: 100dvh;
+}
+@media (max-width: 374px) {
+  :root { --margen: var(--space-md); }
+}
+@media (max-height: 740px) {
+  :root {
+    --space-top: var(--space-xl);
+    --top-interior: var(--space-lg);
+    --space-hero: var(--space-lg);
+    --space-xxl: var(--space-lg);
+  }
+}
+@media (min-width: 600px) {
+  html[data-vista="celular"] {
+    --alto-app: min(var(--frame-height), 100dvh - 2 * var(--space-lg) - 2 * var(--frame-border));
+  }
+}
+/* Controles de viaje y esquema de la red. */
+:root {
+  --linea: var(--color-primary);
+  --inversa: 1;
+  --plano-fondo: #E7EBF1;
+  --plano-verde: #D7E8DA;
+  --plano-parque: #BDDFC9;
+  --plano-rio: #B6D6F1;
+  --mapa-alto: 360px;
+  --sombra-panel: 0 4px 18px rgb(23 43 77 / 6%);
+  --sombra-control: 0 2px 8px rgb(23 43 77 / 14%);
+  --color-pastilla: #E4F5EC;
+  --color-aviso: #FFF2DB;
+  --color-mapa: #B4C1D4;
+  --qr-ancho: 242px;
+  --monto: 2.25rem;
+  --lista-max: 216px;
+  --redondo: 50%;
+  --espacio-interior: 28px;
+  --trazo-mapa: 3;
+  --trazo-ruta: 5;
+  --grosor: 2px;
+  --espacio-mini: 2px;
+  --columna-max: 3.5rem;
 }
