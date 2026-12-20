@@ -4,14 +4,16 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 ## Sprint 1 (semana 12)
 
-- **Objetivo:** TODO (el de `04-backlog.md`)
-- **Historias:** TODO
+- **Objetivo:** Implementar el registro, inicio de sesión y menú principal de la aplicación.
+- **Historias:** H1, H2, H3
 
 ### Qué se hizo
 
 | Historia | Qué se construyó | Quién la revisó | Commit |
 |---|---|---|---|
-| TODO | TODO | TODO | TODO |
+| H1 | Pendiente (el repositorio aún contiene la plantilla inicial) | TODO | TODO |
+| H2 | Pendiente (el repositorio aún contiene la plantilla inicial) | TODO | TODO |
+| H3 | Pendiente (el repositorio aún contiene la plantilla inicial) | TODO | TODO |
 
 ### Prueba con el equipo vecino (ficha de la clase)
 
@@ -32,6 +34,6 @@ Un bloque por sprint. Lo actualiza el agente al terminar cada historia y lo revi
 
 ### Al cerrar: qué sigue y qué nos frena
 
-TODO
+Sigue completar la documentación base pendiente en `docs/` e implementar las historias del Sprint 1 (`H1`, `H2` y `H3`: registro, inicio de sesión y menú principal) sobre la plantilla inicial. Nos frena tener los insumos completos de investigación, Figma y diseño en `docs/` antes de construir y probar con el equipo vecino.
 
 <!-- Copien el bloque "Sprint 1" para los sprints 2, 3 y 4. -->
