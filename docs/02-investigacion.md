@@ -58,9 +58,9 @@ El guion contiene seis preguntas sobre primera impresión, navegación, claridad
 | Actividad | Resultado observado (n = 2) | Interpretación para el diseño |
 |---|---|---|
 | Registro | 1 de 2 eligió el registro inmediatamente. La otra persona abrió un perfil existente y luego consiguió salir y registrarse. | Separar con claridad la acción de entrar de la de crear un perfil. El inicio de la tarea no demuestra por sí solo que se completó. |
-| Cierre de sesión | 1 de 2 necesitó ayuda para ubicar el botón. La otra persona lo encontró fácilmente. | Mantener «Cerrar sesión» visible y con texto, además del icono. |
+| Cierre de sesión | 1 de 2 necesitó ayuda para ubicar el botón. La otra persona lo encontró fácilmente. | Mantener "Cerrar sesión" visible y con texto, además del icono. |
 | Menú | 2 de 2 dieron señales de comprensión. Una persona explicó las opciones y la otra realizó las actividades con ayuda de las descripciones. | Conservar un nombre y una descripción por opción. |
-| Mapa | 2 de 2 usaron los filtros. Una persona seleccionó una parada y la otra probó todos los filtros. 1 de 2 confundió el tiempo de caminata con el de llegada de la unidad. | Identificar explícitamente «A pie» y «Unidad en» al mostrar los dos tiempos. |
+| Mapa | 2 de 2 usaron los filtros. Una persona seleccionó una parada y la otra probó todos los filtros. 1 de 2 confundió el tiempo de caminata con el de llegada de la unidad. | Identificar explícitamente "A pie" y "Unidad en" al mostrar los dos tiempos. |
 
 **Tiempos, errores y SUS.** En las páginas 2 y 3 del informe se describen incidentes, pero no se reportan duraciones cronometradas, una cuenta sistemática de errores ni un puntaje SUS del prototipo. Los minutos que aparecen en el mapa son datos de viaje simulados, no tiempos de ejecución de una prueba.
 
