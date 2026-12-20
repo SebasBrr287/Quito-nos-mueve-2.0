@@ -52,7 +52,7 @@ La cabecera muestra "Quito Nos Mueve", "2.0", "Bienvenido" y "Quito te espera.".
 | Consultar saldo | Consulta el saldo de tu cuenta | [Consultar saldo](figma/saldo.png) | H7 · Sprint 2 |
 | Generar QR | Paga de forma rápida sin tarjeta ni efectivo | [Código de demostración](figma/qr.png) | H9 y H10 · Sprint 3 |
 
-En H3, "Planificar ruta" y "Consulta de saldo" nombran las mismas acciones que "Planificar viaje" y "Consultar saldo» en Figma. Los rótulos de los botones siguen el prototipo. El texto de apoyo del QR en la aplicación dice «Simula un viaje y revisa tu código". Cada opción abre una pantalla con sus propios controles. Las capturas de este documento sirven para comparar el diseño.
+En H3, "Planificar ruta" y "Consulta de saldo" nombran las mismas acciones que "Planificar viaje" y "Consultar saldo» en Figma. Los rótulos de los botones siguen el prototipo. El texto de apoyo del QR en la aplicación dice "Simula un viaje y revisa tu código". Cada opción abre una pantalla con sus propios controles. Las capturas de este documento sirven para comparar el diseño.
 
 ## 4. Destinos en el prototipo de Figma
 
