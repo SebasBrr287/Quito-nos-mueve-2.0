@@ -16,7 +16,7 @@ Las observaciones proceden de la [inspección heurística](01-persona.md). Los i
 
 ## Encuesta del 15 de noviembre de 2026
 
-Recibimos **27 respuestas**. La página 5 del informe enlaza a la hoja de resultados. Como el informe no incluye la URL del formulario original, transcribimos [las nueve preguntas y sus opciones](#cuestionario-del-progreso-2) para que se puedan consultar sin exponer las respuestas individuales.
+Recibimos **27 respuestas** a la [encuesta de Quito Nos Mueve 2.0 en Google Forms](https://docs.google.com/forms/d/e/1FAIpQLSd9UQh2Lic3gQvGw587Nxm7cImElt949a3oUnKFgEh3-B0M9w/viewform). También se pueden consultar [las nueve preguntas y sus opciones](#cuestionario-del-progreso-2) en este documento. La página 5 del informe enlaza a la hoja de resultados. Aquí presentamos únicamente datos agregados para proteger la privacidad de los participantes.
 
 ### Hábitos y preferencias
 
