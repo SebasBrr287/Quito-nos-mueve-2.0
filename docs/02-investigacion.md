@@ -4,15 +4,26 @@
 
 Evaluamos la aplicación original mediante una [inspección heurística](01-persona.md). Identificamos **5 problemas de usabilidad**. De ellos, 4 se clasificaron como mayores (gravedad 3 de 4) y 1 como moderado (2 de 4).
 
+- **T1. Inicio de sesión (F1).** La app vuelve a pedir el inicio de sesión al intentar abrir el QR.
+- **T2. Paradas y rutas (F3 y F4).** Cuesta distinguir las paradas en el mapa. Al elegir una, las rutas y los tiempos de llegada son poco visibles.
+- **T3. Código QR (F2).** La cuenta regresiva de 15 segundos genera dudas sobre la vigencia del código.
+- **Pantalla de inicio (F5).** Las opciones secundarias compiten con las funciones de transporte.
+
+**SUS de la interfaz original:** La inspección evaluó la gravedad de los problemas. Para obtener un puntaje SUS se necesitan las respuestas al cuestionario de usabilidad.
+
+## Prueba interna complementaria del rediseño Quito Nos Mueve 2.0
+
+Dos integrantes del equipo (A y B) probaron el rediseño después de la inspección de la semana 7. Los tiempos y errores corresponden exclusivamente a esta prueba interna y se presentan por separado de la validación de Figma del 23 de noviembre.
+
+Contamos como éxito completar la tarea sin ayuda, incluso si la persona cometió errores. Para cada tarea promediamos los dos tiempos y sumamos los errores de ambos participantes.
+
 | Tarea | Participantes (n) | Éxito (x de n) | Tiempo promedio | Errores | Observación |
 |---|:---:|:---:|:---:|:---:|---|
-| T1: Ingresar con una cuenta registrada | — | — | — | — | **F1.** La app vuelve a pedir el inicio de sesión al intentar abrir el QR. |
-| T2: Buscar una parada y consultar una ruta | — | — | — | — | **F3 y F4.** Cuesta distinguir las paradas en el mapa. Al elegir una, las rutas y los tiempos de llegada son poco visibles. |
-| T3: Acceder al código QR | — | — | — | — | **F2.** La cuenta regresiva de 15 segundos genera dudas sobre la vigencia del código. |
+| T1: Ingresar con una cuenta registrada | 2 | 2 de 2 | 27,5 s | 2 | A tardó 30 s sin errores. B tardó 25 s y cometió 2 errores. |
+| T2: Buscar una parada y consultar una ruta | 2 | 2 de 2 | 20 s | 1 | A tardó 15 s y cometió 1 error. B tardó 25 s sin errores. |
+| T3: Acceder al código QR | 2 | 2 de 2 | 10 s | 0 | Ambos accedieron al QR en 10 s sin errores. |
 
-**SUS de la interfaz original:** No aplica a esta inspección heurística. La gravedad de los hallazgos y el puntaje SUS son indicadores distintos.
-
-**—** señala las métricas de una prueba con participantes. La inspección evaluó la interfaz y detectó además un problema transversal (**F5**). En el inicio, las opciones secundarias compiten con las funciones de transporte.
+Los dos integrantes completaron las tres tareas sin ayuda (6 de 6 ejecuciones, 100 %). **El inicio de sesión tomó más tiempo** (27,5 s en promedio) y concentró 2 de los 3 errores. El acceso al QR fue la tarea más rápida (10 s). Estos resultados describen la experiencia del equipo y no permiten calcular una mejora frente a la aplicación original.
 
 ## Encuesta
 
