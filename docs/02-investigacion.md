@@ -16,7 +16,7 @@ Las observaciones proceden de la [inspección heurística](01-persona.md). Los i
 
 ## Encuesta del 15 de noviembre de 2026
 
-La hoja de resultados que acompaña a *Encuestas para mejorar aplicaciones y generación de informes visuales* contiene 27 filas de respuestas. El enlace de la página 5 conduce a la hoja, no al formulario de captación. En este repositorio público presentamos los resultados agregados y conservamos las respuestas individuales en el material de clase.
+Recibimos **27 respuestas**. La página 5 del informe enlaza a la hoja de resultados. Como el informe no incluye la URL del formulario original, transcribimos [las nueve preguntas y sus opciones](#cuestionario-del-progreso-2) para que se puedan consultar sin exponer las respuestas individuales.
 
 ### Hábitos y preferencias
 
@@ -43,7 +43,7 @@ La mayor dificultad percibida se concentra en encontrar la parada y la ruta. El 
 
 ## Entrevistas del 22 de noviembre de 2026
 
-El guion contiene seis preguntas sobre primera impresión, navegación, claridad de las opciones, búsqueda, acceso al QR y mejoras. Usamos identificadores anónimos y extractos de los subtítulos del video "Entrevistas". Los minutos corresponden a la grabación incluida en el informe de clase. La grabación se comparte como «No listado» en el material del curso.
+El [guion de la entrevista](#guion-de-la-entrevista) contiene seis preguntas sobre primera impresión, navegación, claridad de las opciones, búsqueda, acceso al QR y mejoras. Usamos identificadores anónimos y extractos de los subtítulos del video "Entrevistas". Los minutos corresponden a la grabación incluida en el informe de clase. La grabación se comparte como «No listado» en el material del curso.
 
 | ID | Contexto y acción comentada | Hallazgo | Fragmento y minuto |
 |---|---|---|---|
@@ -77,3 +77,42 @@ El guion contiene seis preguntas sobre primera impresión, navegación, claridad
 3. [Pantallas y decisiones de diseño](03-figma.md).
 4. *Encuestas para mejorar aplicaciones y generación de informes visuales*, 15 de noviembre de 2026, pp. 2 a 5 y hoja de respuestas del equipo.
 5. *Entrevistas para mejorar aplicaciones y presentación de videos*, 22 de noviembre de 2026, p. 2 y video de 10 min 57 s. Entrevistas a partir de 00:00, 03:29 y 08:42.
+
+## Cuestionario del Progreso 2
+
+Las preguntas proceden de los encabezados de la hoja de respuestas y las opciones, de las páginas 2 a 5 del informe de la encuesta.
+
+### Hábitos y preferencias de uso
+
+| Pregunta | Opciones |
+|---|---|
+| ¿Con qué frecuencia utilizas aplicaciones relacionadas con el transporte público? | Todos los días · Varias veces por semana · Una vez por semana · Ocasionalmente · Nunca |
+| ¿Qué tan fácil te resulta encontrar la información que necesitas en una aplicación de transporte? | Muy fácil · Fácil · Ni fácil ni difícil · Difícil · Muy difícil |
+| ¿Qué función utilizas con mayor frecuencia en este tipo de aplicaciones? | Consultar rutas y recorridos · Revisar mapas y estaciones · Consultar saldo disponible · Generar códigos QR · Consultar horarios del transporte |
+| ¿Consideras que la información de las aplicaciones de transporte está organizada de manera clara? | Totalmente de acuerdo · De acuerdo · Ni de acuerdo ni en desacuerdo · En desacuerdo · Totalmente en desacuerdo |
+
+### Dificultad de las tareas
+
+Cada participante calificó las siguientes tareas del 1 al 5.
+
+- Ingresar con una cuenta registrada.
+- Buscar una parada y consultar una ruta.
+- Acceder al código QR.
+
+| 1 | 2 | 3 | 4 | 5 |
+|---|---|---|---|---|
+| Muy fácil | Fácil | Ni fácil ni difícil | Difícil | Muy difícil |
+
+### Preguntas abiertas
+
+- Describe tu experiencia al usar nuestro prototipo.
+- ¿Cómo podemos mejorar nuestro prototipo?
+
+## Guion de la entrevista
+
+1. ¿Qué impresión te dio el prototipo al utilizarlo por primera vez y por qué?
+2. ¿Cómo te sentiste al navegar por las diferentes opciones? ¿Hubo algo que te resultara confuso?
+3. ¿Qué tan fácil o difícil fue entender para qué servía cada función? ¿Hubo alguna que no te quedó clara?
+4. ¿Cómo fue tu experiencia al intentar encontrar las funciones que necesitabas? Cuéntanos qué te facilitó o dificultó hacerlo.
+5. ¿Qué opinas del diseño y el acceso al código QR? ¿Cómo sería tu experiencia utilizándolo durante un viaje?
+6. Si pudieras cambiar, añadir o eliminar algo del prototipo, ¿qué harías y por qué?
