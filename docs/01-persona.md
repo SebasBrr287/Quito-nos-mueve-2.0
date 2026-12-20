@@ -41,4 +41,4 @@ El informe del P1 calificó cuatro problemas como mayores y uno como moderado. P
 - Equipo de HCI. (2026, 18 de octubre). *Desarrollo de un prototipo de interfaz de usuario con análisis de usuario y competencia*. Apartado «Hallazgos», Progreso 1, UDLA.
 - Equipo de HCI. (2026). *Quito Nos Mueve 2.0 (Interfaz de Usuario)*. Diapositivas 3 a 5, Progreso 1.
 - Tidwell, J., Brewer, C., & Valencia, A. (2020). *Designing interfaces: Patterns for effective interaction design* (3.ª ed., cap. 1). O’Reilly Media.
-- Equipo de HCI. (2026, 23 de noviembre). *Funcionamiento de la solución Progreso 2* (pp. 2 y 3). [Resultados de las pruebas](02-investigacion.md).
+- Equipo de HCI. (2026, 23 de noviembre). *Funcionamiento de la solución Progreso 2* (pp. 2 y 3).
