@@ -12,7 +12,7 @@ Cuando una persona llega a la parada, necesita saber qué bus tomar y tener list
 
 - **Producto evaluado.** Aplicación móvil [Quito Nos Mueve](https://quitonosmueve.quito.gob.ec/).
 - **Tareas del Progreso 2.** Registrar un perfil, cambiar de cuenta, reconocer las opciones del menú y filtrar paradas para consultar los tiempos de viaje.
-- **Evidencia del Progreso 1.** En la pantalla «Mi código QR - Buses», el contador anuncia otra actualización en 15 segundos. El recorte conserva el indicador y excluye el código personal.
+- **Evidencia del Progreso 1.** En la pantalla "Mi código QR - Buses", el contador anuncia otra actualización en 15 segundos. El recorte conserva el indicador y excluye el código personal.
 
 ![Cuenta regresiva de actualización de la aplicación original](figma/original.png)
 
