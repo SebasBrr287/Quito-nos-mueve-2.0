@@ -11,7 +11,7 @@ Las tecnologías utilizadas cumplen las siguientes funciones:
 - **CSS3:** permite diseñar la interfaz, establecer los colores, las tipografías, los tamaños y adaptar la presentación a dispositivos móviles.
 - **JavaScript:** permite desarrollar las funcionalidades interactivas, gestionar la navegación entre pantallas, consultar rutas, administrar perfiles, simular saldos y generar códigos QR de demostración.
 
-Como herramienta de inteligencia artificial se utilizó Antigravity (Gemini), como consta en la declaración de uso de IA del proyecto.
+Como herramienta de inteligencia artificial se utilizó Antigravity (Gemini) y CHATGPT, como consta en la declaración de uso de IA del proyecto.
 
 La aplicación se publica mediante GitHub Pages, mientras que GitHub se utiliza para almacenar el código fuente y gestionar las modificaciones del proyecto.
 
