@@ -5,7 +5,7 @@ Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web d
 > Ejemplo completo (caso del cubículo de la biblioteca): [hci-proyecto-ejemplo](https://github.com/AndSanG/hci-proyecto-ejemplo), [ver publicado](https://andsang.github.io/hci-proyecto-ejemplo/)
 
 <!-- Al usar la plantilla, cambien el título por el nombre de su app y completen esta línea: -->
-**Equipo:** NRC:       Nombres: Joseph Miño, Sebastian Barrera, Danny Jacho y Sebastian Almagro
+**Equipo:** NRC:5445.                     Nombres: Joseph Miño, Sebastian Barrera, Danny Jacho y Sebastian Almagro
 
 **URL:** https://sebasbrr287.github.io/Quito-nos-mueve-2.0/
 
