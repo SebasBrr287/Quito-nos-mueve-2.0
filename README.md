@@ -1,4 +1,4 @@
-# Proyecto del Progreso 3 de HCI (UDLA)
+# Proyecto del Progreso 3 de HCI (UDLA) - QUITO NOS MUEVE 2.0 
 
 Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web de su proyecto: la misma interfaz que evaluaron en el Progreso 1 y midieron en el Progreso 2, ahora funcionando.
 
