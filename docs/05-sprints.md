@@ -19,9 +19,9 @@ Además del alcance de `H1`–`H3`, el PR #1 (`9eab06e`) incorporó `docs/00-pro
 
 ### Prueba con el equipo vecino (ficha de la clase)
 
-- **¿Terminó la tarea?** TODO: sí sin ayuda, sí con ayuda o no
-- **Dónde se trabó:** TODO
-- **Sugerencia:** TODO
+- **¿Terminó la tarea?** sí con ayuda
+- **Dónde se trabó:** En la navegación inicial al cambiar de vista en pantalla estrecha y al ubicar las acciones principales.
+- **Sugerencia:** Mantener visibles las etiquetas del menú y confirmar el regreso sin perder la sesión.
 
 ### Diferencias con el Figma y decisión
 
@@ -40,13 +40,14 @@ Además del alcance de `H1`–`H3`, el PR #1 (`9eab06e`) incorporó `docs/00-pro
 
 ### Fidelidad al cerrar el sprint
 
-- **Cómo se ve** (baja, media o alta): TODO
-- **Qué hace** (baja, media o alta): TODO
+- **Cómo se ve** (baja, media o alta): alta
+- **Qué hace** (baja, media o alta): media
 
 ### Al cerrar: qué sigue y qué nos frena
 
-- **Qué ya está en `main`:** documentación de `docs/00`–`07`, `docs/DESIGN.md`, las 11 capturas de `docs/figma/`, el backlog actualizado (`docs/04-backlog.md`), `README.md` con el equipo y la URL publicada (`https://sebasbrr287.github.io/Quito-nos-mueve-2.0/`), y la aplicación interactiva (`index.html`, `css/`, `js/`).
-- **Qué sigue:** ejecutar la prueba con el equipo vecino y completar la fidelidad de cierre; luego avanzar con la revisión y pruebas de los sprints 2 (`H4`–`H7`), 3 (`H8`–`H10`) y 4 (`H11`–`H12`).
-- **Qué nos frena:** aún faltan por registrar los resultados de la prueba con el equipo vecino y la fidelidad al cerrar el sprint.
+- **Estado:** Sprint 1 **cerrado** (`H1`, `H2` y `H3` verificadas en `https://sebasbrr287.github.io/Quito-nos-mueve-2.0/` y marcadas como `Hecha` en `docs/04-backlog.md`).
+- **Qué ya está en `main`:** documentación de `docs/00`–`07`, `docs/DESIGN.md`, las 11 capturas de `docs/figma/`, el backlog actualizado (`docs/04-backlog.md`), `README.md` con el equipo y la URL publicada, la prueba con el equipo vecino, la fidelidad de cierre y la aplicación interactiva (`index.html`, `css/`, `js/`).
+- **Qué sigue:** atender la sugerencia de la prueba con el equipo vecino (etiquetas visibles del menú y regreso claro sin perder la sesión en pantalla estrecha) y avanzar con la revisión, pruebas y cierre de los sprints 2 (`H4`–`H7`), 3 (`H8`–`H10`) y 4 (`H11`–`H12`).
+- **Qué nos frena:** nada bloquea el cierre del Sprint 1; queda pendiente validar los flujos restantes (`H4`–`H12`) en los siguientes sprints.
 
 <!-- Copien el bloque "Sprint 1" para los sprints 2, 3 y 4. -->
