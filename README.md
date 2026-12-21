@@ -1,4 +1,4 @@
-# Proyecto del Progreso 3 de HCI (UDLA) - QUITO NOS MUEVE 2.0 
+[# Proyecto del Progreso 3 de HCI (UDLA) - QUITO NOS MUEVE 2.0 
 
 Plantilla para construir, por sprints y con ayuda de la IA, la aplicación web de su proyecto: la misma interfaz que evaluaron en el Progreso 1 y midieron en el Progreso 2, ahora funcionando.
 
@@ -136,3 +136,44 @@ Ninguna de las tres necesita archivos de configuración. Si usan Netlify o Verce
 ## Uso de IA
 
 Se permite y se espera, pero se declara: `docs/06-ia.md` dice qué herramienta usaron, para qué y qué corrigieron ustedes. Antes de entregar revisen que no quede texto de la IA sin editar (respuestas del chat pegadas, "Lorem ipsum", `TODO:`).
+](https://sebasbrr287.github.io/Quito-nos-mueve-2.0/
+
+# Quito Nos Mueve 2.0
+
+Proyecto del Progreso 3 de Interacción Hombre-Computador (UDLA).
+
+## Equipo 05
+
+**NRC:** 5445
+
+## Integrantes
+
+- Joseph Miño
+- Sebastián Barrera
+- Danny Jacho
+- Sebastián Almagro
+
+## Descripción
+
+Quito Nos Mueve 2.0 es una aplicación web orientada a mejorar la experiencia de los usuarios del transporte público de Quito, facilitando la consulta de rutas, paradas, saldo y generación de códigos QR mediante una interfaz accesible e intuitiva.
+
+## Tecnologías utilizadas
+
+- HTML5
+- CSS3
+- JavaScript
+- LocalStorage
+- GitHub Pages
+- Figma
+
+## Documentación
+
+- [Proyecto](docs/00-proyecto.md)
+- [Persona](docs/01-persona.md)
+- [Investigación](docs/02-investigacion.md)
+- [Prototipo de Figma](docs/03-figma.md)
+- [Backlog](docs/04-backlog.md)
+- [Sprints](docs/05-sprints.md)
+- [Declaración de uso de IA](docs/06-ia.md)
+- [Tecnología](docs/07-tecnologia.md)
+- [Sistema de diseño](docs/DESIGN.md))
