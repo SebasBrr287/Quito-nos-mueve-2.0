@@ -39,7 +39,7 @@ QuitoNosMueve 2.0 se encuentra publicado mediante **GitHub Pages**, servicio que
 
 El prototipo está disponible públicamente en el siguiente enlace:
 
-https://sebasbrr287.github.io/Quito-nos-mueve-2.0/#/menu
+https://sebasbrr287.github.io/Quito-nos-mueve-2.0/
 
 Para publicar una actualización de la aplicación se deben seguir estos pasos:
 
