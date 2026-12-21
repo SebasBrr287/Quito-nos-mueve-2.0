@@ -22,7 +22,7 @@ Copien aquí su backlog del Taller ágil, ya con las correcciones de la ficha IN
 
 Estados: Pendiente, En curso, Hecha (cumple su criterio y está publicada), No esta vez.
 
-> **Nota sobre los nombres y el estado actual:** En `docs/03-figma.md`, los rótulos exactos del prototipo son "Planificar viaje" y "Consultar saldo" (equivalentes a "Planificar ruta" y "Consulta de saldo" de la redacción inicial). Las historias `H1`–`H12` figuran como **En curso** porque ya existe una implementación interactiva en la rama `main` (PR #1, commit `9eab06e`), pero aún falta verificar la publicación en GitHub Pages, la revisión del equipo y las pruebas con usuarios / equipo vecino para poder marcarlas como **Hecha** (según `docs/00-proyecto.md` y la definición de esta tabla).
+> **Nota sobre los nombres y el estado actual:** En `docs/03-figma.md`, los rótulos exactos del prototipo son "Planificar viaje" y "Consultar saldo" (equivalentes a "Planificar ruta" y "Consulta de saldo" de la redacción inicial). La aplicación ya se encuentra publicada en GitHub Pages en `https://sebasbrr287.github.io/Quito-nos-mueve-2.0/` (según `README.md` y `docs/07-tecnologia.md`), y `H1`–`H3` ya cuentan con revisión registrada en `docs/05-sprints.md`. Las historias permanecen en **En curso** hasta que el equipo confirme la verificación en la URL publicada y complete la prueba con el equipo vecino para poder marcarlas como **Hecha** (según `docs/00-proyecto.md` y la definición de esta tabla).
 
 ## Plan de sprints
 
