@@ -45,22 +45,6 @@
 - **Textos exactos:** «Planificar viaje», «¿A dónde vamos?», «Explora las opciones para tu próximo viaje.», «ORIGEN», «Escribe tu punto de partida», «DESTINO», «Escribe a dónde quieres ir» y «Consultar rutas».
 - **Qué pasa al tocar cada botón:** «Consultar rutas» inicia la búsqueda con el origen y el destino ingresados. La flecha vuelve al menú.
 
-### Pantalla 6: Consultar saldo
-
-![Consultar saldo](figma/saldo.png)
-
-- **Para qué sirve:** Consultar el saldo de la cuenta de transporte.
-- **Textos exactos:** «Consultar saldo», «Tu saldo de transporte», «Saldo no disponible» y «Este prototipo no está conectado a una cuenta de transporte.»
-- **Qué pasa al tocar cada botón:** La flecha vuelve al menú principal.
-
-### Pantalla 7: Generar QR
-
-![Código QR de demostración](figma/qr.png)
-
-- **Para qué sirve:** Ver el código de viaje y comprobar si está disponible.
-- **Textos exactos:** «Tu código de viaje», «QR disponible», «Actualizado a las 9:41 · Demostración», «QR de demostración · No válido para viajar», «Tu código se mantiene disponible durante el trayecto y se actualiza automáticamente» y «Actualización automática: estado de ejemplo.»
-- **Qué pasa al tocar cada botón:** Al tocar «Generar QR» en el menú, aparece el código de demostración con la hora de actualización.
-
 ## Cambios del P2 respecto a la interfaz original
 
 | Cambio | Dato que lo justifica (con su n) | Pantalla |
